@@ -3,7 +3,7 @@
 
 # Hi there! My name is Steven Yoon👋
 
-![I am a Senior](../gw_horizontal_2c.png)
+![I am a Senior](gw_horizontal_2c.png)
 
 ### I am a Computer Science Student at George Washington University. 
 
