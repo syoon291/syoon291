@@ -18,5 +18,3 @@ Software engineer building small, practical tools for everyday use.
 #### 🧰 Toolbox
 
 `Java` `Python` `C` `JavaScript` `Kotlin` `SQL` · `Flask` `MySQL` `REST` `MuleSoft` `AWS` · `Git` `TeamCity` `Postman` `Android Studio`
-
-<sub>Earlier profile archive: [archive/README-2023.md](archive/README-2023.md).</sub>
